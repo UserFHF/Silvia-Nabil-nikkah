@@ -35,9 +35,15 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 .verse{font-style:italic;font-size:1.3rem;max-width:560px;margin:28px auto 0}.ref{color:var(--muted);font-size:.95rem}
 @media(max-width:520px){.hero{padding:15px 9px 30px}.invite{padding:44px 16px 28px}.invite:before,.invite:after{width:135px;height:135px}.lantern{transform:scale(.78);transform-origin:top}.arabic{font-size:1.9rem}.parents{font-size:1rem}.details{margin-top:20px}.scriptname{font-size:clamp(2.5rem,10vw,3.4rem)}section.more{padding:28px 10px 45px}.panel{padding:26px 13px}}
 @media(prefers-reduced-motion:no-preference){.invite{animation:appear 1.1s ease both}@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}}
+
+/* Cinematic invitation opening */
+.opening{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at center,#fff9eb,#e8d2a5);transition:opacity .85s ease,visibility .85s}.opening.dismissed{opacity:0;visibility:hidden;pointer-events:none}.opening-inner{width:min(88vw,440px);text-align:center}.open-caption{font:italic 1.25rem 'Cormorant Garamond',serif;color:#806c50;letter-spacing:.04em;margin:0 0 22px}.envelope{position:relative;width:100%;aspect-ratio:1.55;background:linear-gradient(145deg,#f8e9c7,#e7ce96);border:1px solid #b18a35;box-shadow:0 22px 55px #75551f30;cursor:pointer;perspective:900px;overflow:visible}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#f4dfb0,#e8cf94)}.env-flap{position:absolute;inset:0 0 auto;height:62%;background:linear-gradient(160deg,#fff4d9,#dfc17b);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s cubic-bezier(.2,.7,.2,1);z-index:3;border-top:1px solid #b18a35}.env-front{position:absolute;inset:0;background:linear-gradient(35deg,#e8ce94 0 49.5%,transparent 50%),linear-gradient(-35deg,#f5e3b6 0 49.5%,transparent 50%);z-index:2;pointer-events:none}.seal{position:absolute;z-index:4;left:50%;top:52%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff6dd;font:1.6rem 'Amiri',serif;background:radial-gradient(circle at 35% 25%,#d8b85e,#9a7123);box-shadow:0 4px 12px #70501e44;border:1px solid #f3df9e;transition:opacity .35s}.open-label{display:block;margin-top:26px;font:600 .76rem 'Playfair Display',serif;letter-spacing:.2em;color:#9a742a;text-transform:uppercase}.open-label:after{content:'  ↓';font-size:1rem}.opening.opening-away .env-flap{transform:rotateX(180deg)}.opening.opening-away .seal{opacity:0}.hero{opacity:0;transform:translateY(18px) scale(.985);transition:opacity 1s ease,transform 1s ease}.body-ready .hero{opacity:1;transform:none}.body-ready .invite{animation:cardBloom 1.15s .15s both}@keyframes cardBloom{from{opacity:0;transform:translateY(20px) scale(.97);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){.opening,.env-flap,.seal,.hero{transition:none!important}.body-ready .invite{animation:none!important}}
 </style>
 </head>
 <body>
+<div class="opening" id="opening"><div class="opening-inner"><p class="open-caption">A beautiful beginning, sealed with love</p><button class="envelope" id="openInvite" aria-label="Open the wedding invitation"><span class="env-back"></span><span class="env-flap"></span><span class="env-front"></span><span class="seal">ب</span></button><span class="open-label">Tap to open invitation</span></div></div>
+
 <main>
 <section class="hero" aria-label="Nikkah invitation">
 <div class="invite">
@@ -69,4 +75,5 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 </section>
 
 </main>
+<script>const cover=document.getElementById('opening');const trigger=document.getElementById('openInvite');let opened=false;trigger.addEventListener('click',()=>{if(opened)return;opened=true;cover.classList.add('opening-away');document.body.classList.add('body-ready');window.setTimeout(()=>cover.classList.add('dismissed'),850);});</script>
 </body></html>
