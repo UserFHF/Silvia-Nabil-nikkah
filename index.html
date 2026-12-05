@@ -63,6 +63,27 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 @media(max-width:560px){.hero{padding:26px 10px 42px}.invite{padding:36px 18px 28px}.invite:before,.invite:after{width:145px;height:145px}.couple-block{grid-template-columns:1fr;gap:14px;padding:23px 0}.ampersand{font-size:2.1rem;line-height:1}.person .scriptname{font-size:2.7rem}.person .parents{font-size:1rem}.invitation-copy{font-size:1.17rem}.date-panel{padding:22px 10px}.verse-arabic{font-size:1.75rem}.card-topline{margin-bottom:20px}}
 @media(prefers-reduced-motion:no-preference){.couple-block,.date-panel,.venue-panel,.verse-block,.closing{animation:riseIn .85s both}.date-panel{animation-delay:.12s}.venue-panel{animation-delay:.2s}.verse-block{animation-delay:.28s}.closing{animation-delay:.36s}@keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
 
+
+/* Re-timed opening sequence: flap, letter lift, envelope exit, card reveal */
+.envelope{appearance:none;-webkit-appearance:none;border-radius:0;outline:none;touch-action:manipulation}
+.envelope:focus-visible{outline:2px solid #9a742a;outline-offset:8px}
+.opening.opening-away .env-flap{animation:flapReveal .95s cubic-bezier(.2,.72,.2,1) forwards;transform:none}
+.opening.opening-away .letter{animation:letterRise 1.2s cubic-bezier(.18,.72,.22,1) .28s both}
+.opening.opening-away .seal{animation:sealRelease .38s ease .08s both;opacity:1}
+.opening.opening-away .envelope{animation:envelopeDepart .9s cubic-bezier(.4,0,.8,.3) 1.42s both}
+.opening.opening-away .open-label,.opening.opening-away .open-hint{opacity:0;transition:opacity .3s ease}
+.opening.opening-away .opening-heading{opacity:0;transform:translateY(-10px);transition:opacity .45s ease,transform .45s ease}
+.opening.opening-away .opening-footer{opacity:0;transition:opacity .45s ease}
+.opening.opening-away .ornament{opacity:0;transition:opacity .3s ease .3s}
+.hero{opacity:0;transform:translateY(22px) scale(.985);transition:opacity 1.05s ease,transform 1.05s cubic-bezier(.2,.7,.2,1)}
+.body-ready .hero{opacity:1;transform:none;transition-delay:1.55s}
+@keyframes flapReveal{0%{transform:rotateX(0)}100%{transform:rotateX(180deg)}}
+@keyframes letterRise{0%{transform:translateY(0) scale(1);filter:brightness(1)}65%{transform:translateY(-76%) scale(1.045);filter:brightness(1.04)}100%{transform:translateY(-69%) scale(1.035);filter:brightness(1)}}
+@keyframes sealRelease{to{opacity:0;transform:translate(-50%,-42%) scale(.72)}}
+@keyframes envelopeDepart{to{transform:translateY(34px) scale(.88);opacity:0;filter:blur(2px)}}
+@media(max-width:520px){.body-ready .hero{transition-delay:1.45s}}
+@media(prefers-reduced-motion:reduce){.opening.opening-away .env-flap,.opening.opening-away .letter,.opening.opening-away .seal,.opening.opening-away .envelope{animation:none!important}.body-ready .hero{transition-delay:0s}}
+
 </style>
 </head>
 <body>
@@ -117,5 +138,17 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 </section>
 
 </main>
-<script>const cover=document.getElementById('opening');const trigger=document.getElementById('openInvite');let opened=false;trigger.addEventListener('click',()=>{if(opened)return;opened=true;cover.classList.add('opening-away');document.body.classList.add('body-ready');window.setTimeout(()=>cover.classList.add('dismissed'),1450);});</script>
+<script>
+const cover=document.getElementById('opening');
+const trigger=document.getElementById('openInvite');
+let opened=false;
+trigger.addEventListener('click',()=>{
+  if(opened)return;
+  opened=true;
+  trigger.disabled=true;
+  cover.classList.add('opening-away');
+  document.body.classList.add('body-ready');
+  window.setTimeout(()=>cover.classList.add('dismissed'),2350);
+});
+</script>
 </body></html>
