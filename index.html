@@ -44,6 +44,25 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 .opening{background:radial-gradient(ellipse at 50% 38%,#fffdf6 0%,#f7edda 43%,#e4d0a7 100%);overflow:hidden}.opening:before,.opening:after{content:"";position:absolute;inset:18px;border:1px solid #b18a3566;pointer-events:none}.opening:after{inset:25px;border-color:#b18a3533}.opening-inner{position:relative;z-index:2;width:min(88vw,500px)}.opening-heading{margin-bottom:34px}.eyebrow{display:block;font:600 .62rem 'Playfair Display',serif;letter-spacing:.34em;text-transform:uppercase;color:#a17b34}.open-caption{font:italic clamp(1.35rem,4vw,1.75rem) 'Cormorant Garamond',serif;color:#6d5738;margin:13px 0 0}.envelope{display:block;border:0;padding:0;margin:auto;width:100%;aspect-ratio:1.58;background:transparent;box-shadow:0 30px 70px #60451e35,0 8px 18px #60451e20;filter:drop-shadow(0 2px 0 #fff8e5);overflow:visible;transform:translateZ(0);isolation:isolate}.env-back{inset:0;background:linear-gradient(145deg,#f4e4bf,#d9bd7c 55%,#c6a45c);border:1px solid #a7802f;box-shadow:inset 0 0 0 7px #f4e4bf, inset 0 0 0 8px #b18a35}.env-back:before{content:"";position:absolute;inset:13px;border:1px solid #fff1c7aa}.env-back:after{content:"";position:absolute;inset:20px;background:repeating-linear-gradient(45deg,#fff4d322 0 1px,transparent 1px 7px);opacity:.6}.letter{position:absolute;z-index:1;left:13%;right:13%;top:8%;height:88%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#fffdf3,#f7edda);border:1px solid #c6a65d;box-shadow:0 3px 15px #7153232b;transition:transform 1.15s cubic-bezier(.2,.75,.2,1);color:#a17b34}.letter:before{content:"";position:absolute;inset:7px;border:1px solid #d5bd82}.letter-monogram{font:clamp(2.6rem,9vw,4rem) 'Great Vibes',cursive}.letter-monogram i{font-size:.65em}.letter-rule{font:600 .48rem 'Playfair Display',serif;letter-spacing:.18em;margin-top:8px}.env-flap{height:68%;background:linear-gradient(155deg,#fff0c9 0%,#e9d092 52%,#d0ae65 100%);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1.05s cubic-bezier(.2,.7,.2,1);z-index:4;backface-visibility:visible;filter:drop-shadow(0 5px 3px #72521b25)}.env-front{inset:0;background:linear-gradient(32deg,#e8d09b 0 49.7%,transparent 50%),linear-gradient(-32deg,#f4e4bb 0 49.7%,transparent 50%),linear-gradient(180deg,transparent 49%,#e4ca8d 50%);z-index:3;pointer-events:none}.env-front:after{content:"";position:absolute;inset:12px;border:1px solid #fff1c477;clip-path:polygon(0 0,50% 48%,100% 0,100% 100%,0 100%)}.ornament{position:absolute;z-index:5;top:14%;font:3rem 'Great Vibes',cursive;color:#9e792f;opacity:.7;pointer-events:none}.ornament-left{left:8%;transform:rotate(-35deg)}.ornament-right{right:8%;transform:scaleX(-1) rotate(-35deg)}.seal{top:52%;width:76px;height:76px;border:2px solid #f3df9e;outline:1px solid #987024;outline-offset:4px;background:radial-gradient(circle at 32% 25%,#e8ca77 0%,#bd9440 38%,#80591c 100%);box-shadow:0 7px 18px #5c411b66,inset 0 2px 5px #fff5ca88;font:1.5rem 'Playfair Display',serif;letter-spacing:-.08em}.seal:before{content:"";position:absolute;inset:5px;border:1px solid #f4dfa0;border-radius:50%;opacity:.75}.seal>span{position:relative;text-shadow:0 1px 2px #684714}.seal-amp{font:italic .8em 'Cormorant Garamond',serif;padding:0 1px}.open-label{margin-top:35px;font-size:.72rem;letter-spacing:.28em;color:#8c6929}.open-label:after{content:"";}.open-hint{display:block;margin-top:9px;font:italic 1rem 'Cormorant Garamond',serif;color:#9a8767}.opening-footer{position:absolute;bottom:30px;left:0;right:0;font:600 .58rem 'Playfair Display',serif;letter-spacing:.34em;color:#a17b34}.opening-footer span{padding:0 12px;color:#c4a45c}.ambient{position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,#fff9e6aa,transparent 68%);pointer-events:none;animation:glow 6s ease-in-out infinite alternate}.ambient-a{top:-120px;left:-110px}.ambient-b{right:-140px;bottom:-130px;animation-delay:-3s}@keyframes glow{to{transform:scale(1.35);opacity:.5}}.opening.opening-away .env-flap{transform:rotateX(180deg)}.opening.opening-away .seal{opacity:0;transform:translate(-50%,-40%) scale(.75)}.opening.opening-away .letter{transform:translateY(-68%) scale(1.04)}.opening.opening-away .envelope{animation:envelopeLift 1.2s .25s both}@keyframes envelopeLift{to{transform:translateY(12px) scale(.96);opacity:0}}.opening.opening-away .open-label,.opening.opening-away .open-hint{opacity:0;transition:opacity .3s}.opening.opening-away .opening-heading{opacity:0;transition:opacity .4s}.hero{transition:opacity 1.25s ease,transform 1.25s ease}.body-ready .hero{transition-delay:.45s}
 @media(max-width:520px){.opening:before{inset:11px}.opening:after{inset:17px}.opening-heading{margin-bottom:26px}.seal{width:65px;height:65px}.ornament{font-size:2.4rem}.opening-footer{bottom:22px}}
 @media(prefers-reduced-motion:reduce){.ambient{animation:none}.opening.opening-away .envelope{animation:none}}
+
+/* Full invitation editorial redesign */
+.hero{padding:52px 16px 70px;min-height:100svh;background:radial-gradient(ellipse at 50% 42%,#fffaf0aa,transparent 68%)}
+.invite{width:min(100%,760px);padding:clamp(34px,6vw,66px) clamp(20px,7vw,72px) 38px;background:linear-gradient(155deg,#fffdf6 0%,#fbf1dc 48%,#f5e6c7 100%);border:1px solid #b18a35;outline:1px solid #c9ad6b;outline-offset:-8px;box-shadow:0 28px 90px #6e4d1e24,0 5px 18px #6e4d1e12}
+.invite:before{width:230px;height:230px;top:-6px;left:-12px;opacity:.48}.invite:after{width:230px;height:230px;right:-12px;bottom:-8px;opacity:.48}
+.card-topline,.card-bottomline{display:flex;align-items:center;justify-content:center;gap:18px;color:#a17a32;font:600 .62rem 'Playfair Display',serif;letter-spacing:.2em}.card-topline{flex-direction:column;gap:7px;margin-bottom:24px}.card-topline span:first-child{font:1.65rem 'Amiri',serif;letter-spacing:0}.card-topline i,.card-bottomline span{font-style:normal;color:#c2a15b}
+.main-title{font:500 clamp(2rem,6vw,3.35rem)/1.12 'Playfair Display',serif;letter-spacing:0;color:#876525;margin:16px 0 0}.main-title em{font:italic 500 1em 'Cormorant Garamond',serif;color:#b08b43}
+.ornamental-rule{display:flex;align-items:center;justify-content:center;gap:20px;color:#b18a35;margin:22px auto 19px;max-width:260px}.ornamental-rule:before,.ornamental-rule:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#c7a75e)}.ornamental-rule:after{transform:scaleX(-1)}.ornamental-rule span{font:1.6rem 'Great Vibes',cursive}.ornamental-rule b{font-weight:400;font-size:1.05rem}
+.invitation-copy{font-size:1.28rem;line-height:1.45;color:#776345;margin:0 auto 30px;max-width:550px}
+.couple-block{position:relative;display:grid;grid-template-columns:1fr 54px 1fr;align-items:center;gap:8px;margin:0 auto 34px;padding:28px 0;border-top:1px solid #d8c28f;border-bottom:1px solid #d8c28f}
+.person{min-width:0}.person-label,.panel-eyebrow{display:block;font:600 .62rem 'Playfair Display',serif;letter-spacing:.25em;color:#a17b35}.person .scriptname{font-size:clamp(2.05rem,5.3vw,3.15rem);line-height:1.1;margin:13px 0 9px}.person .parents{font-size:1.06rem;line-height:1.35;color:#79684d;margin:0 auto}.ampersand{font:italic 2.8rem 'Cormorant Garamond',serif;color:#bd9b53}
+.date-panel{position:relative;max-width:490px;margin:0 auto 26px;padding:25px 18px 22px;background:linear-gradient(135deg,#f3e4c2,#fff9e9 48%,#efdfb8);border:1px solid #c4a45c;outline:1px solid #dfcc9e;outline-offset:5px;box-shadow:0 10px 28px #74531c12}.date-day{font:italic 1.55rem 'Cormorant Garamond',serif;color:#8b6c35;margin:8px 0 0}.date-main{display:flex;align-items:center;justify-content:center;gap:13px;color:#8d6929}.date-main span{font:500 clamp(2.1rem,6vw,3.1rem) 'Playfair Display',serif}.date-main i{font:italic clamp(2rem,6vw,3rem) 'Great Vibes',cursive;color:#b08a42}.date-bottom{font:600 .65rem 'Playfair Display',serif;letter-spacing:.2em;color:#8c6a31;margin-top:12px}.date-bottom span{color:#c2a15b;padding:0 8px}
+.venue-panel{margin:38px auto 28px}.venue-icon{font-size:1.7rem;color:#ae8840;margin-bottom:5px}.venue-panel h2{font:500 clamp(1.7rem,5vw,2.3rem) 'Playfair Display',serif;color:#876525;margin:8px 0 2px}.venue-panel p{font-size:1.2rem;color:#78664a;margin:0}.lower{margin-top:24px;margin-bottom:23px}
+.verse-block{padding:22px 12px;background:#f6ecd6aa;border-top:1px solid #dfcc9e;border-bottom:1px solid #dfcc9e}.verse-arabic{font:2rem/1.8 'Amiri',serif;color:#99752f}.verse-block p{font:italic 1.3rem 'Cormorant Garamond',serif;color:#786344;margin:5px 0 8px}.verse-block>span{font:600 .56rem 'Playfair Display',serif;letter-spacing:.22em;color:#a17b35}
+.closing{margin:25px auto 20px}.closing>p{font:italic 1.25rem/1.4 'Cormorant Garamond',serif;color:#725e40;margin:0 auto 12px}.closing-script{font:italic 1rem 'Cormorant Garamond',serif;color:#a17b35}.closing .signature{font-size:3.3rem;margin:2px 0 0}.signature i{font:italic .7em 'Cormorant Garamond',serif}
+.card-bottomline{gap:12px;margin-top:23px;font-size:.58rem}
+@media(max-width:560px){.hero{padding:26px 10px 42px}.invite{padding:36px 18px 28px}.invite:before,.invite:after{width:145px;height:145px}.couple-block{grid-template-columns:1fr;gap:14px;padding:23px 0}.ampersand{font-size:2.1rem;line-height:1}.person .scriptname{font-size:2.7rem}.person .parents{font-size:1rem}.invitation-copy{font-size:1.17rem}.date-panel{padding:22px 10px}.verse-arabic{font-size:1.75rem}.card-topline{margin-bottom:20px}}
+@media(prefers-reduced-motion:no-preference){.couple-block,.date-panel,.venue-panel,.verse-block,.closing{animation:riseIn .85s both}.date-panel{animation-delay:.12s}.venue-panel{animation-delay:.2s}.verse-block{animation-delay:.28s}.closing{animation-delay:.36s}@keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+
 </style>
 </head>
 <body>
@@ -53,30 +72,48 @@ section.more{padding:50px 16px 65px;position:relative}.panel{max-width:760px;mar
 <section class="hero" aria-label="Nikkah invitation">
 <div class="invite">
 <div class="lantern one"></div><div class="lantern two"></div>
-<p class="kicker">Together with our families</p>
-<div class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-<div class="rule"><span>✧ ❖ ✧</span></div>
-<p class="kicker">In the name of Allah, the Most Gracious, the Most Merciful</p>
-<p style="font-size:1.2rem;font-style:italic;margin:18px auto 8px">With the blessings of our families<br>and the grace of Allah, we cordially invite you to the</p>
-<h1>NIKKAH CEREMONY</h1>
-<div class="rule"><span>❖</span></div>
-<p class="with">of</p>
-<div class="scriptname">Dr. Silvia Nizam Sifat</div>
-<p class="parents">Daughter of Mr. Nizam Uddin &amp; Mrs. Fahmida Afroz</p>
-<p class="with">with</p>
-<div class="scriptname">Nabil Mohammed Taslim</div>
-<p class="parents">Son of Late Mr. Mohammed Abdul Khaleq Rahat &amp; Mrs. Wahida Yesmin</p>
-<div class="details">
-<strong>Sunday, 10 January 2027</strong>
-<div class="time">After Asr Prayer</div>
-<div class="pin">⌖ &nbsp; Masjid al Mustafa</div>
-<div>Madani Avenue, Dhaka</div>
+<div class="card-topline"><span>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span><i>✦</i><span>THE NIKKAH OF</span></div>
+<p class="kicker">Together with their families</p>
+<h1 class="main-title">A sacred promise,<br><em>a lifetime of love</em></h1>
+<div class="ornamental-rule"><span>❧</span><b>✧</b><span>❧</span></div>
+<p class="invitation-copy">With the blessings of Allah and the love of our families,<br>we joyfully invite you to witness and celebrate the Nikkah of</p>
+<div class="couple-block">
+  <div class="person bride">
+    <span class="person-label">THE BRIDE</span>
+    <div class="scriptname">Dr. Silvia Nizam Sifat</div>
+    <p class="parents">Daughter of<br>Mr. Nizam Uddin<br>&amp; Mrs. Fahmida Afroz</p>
+  </div>
+  <div class="ampersand">&amp;</div>
+  <div class="person groom">
+    <span class="person-label">THE GROOM</span>
+    <div class="scriptname">Nabil Mohammed Taslim</div>
+    <p class="parents">Son of<br>Late Mr. Mohammed Abdul Khaleq Rahat<br>&amp; Mrs. Wahida Yesmin</p>
+  </div>
 </div>
-<p class="note">Your presence and duas will make our Nikkah more special.</p>
-<div class="rule"><span>✧ ❖ ✧</span></div>
-<p class="kicker">With love,</p><p class="signature">Silvia &amp; Nabil</p>
-<svg class="mosque" viewBox="0 0 310 90" aria-hidden="true"><g fill="#b18a35"><path d="M28 88V42h8v46M23 42l9-25 9 25M276 88V42h8v46M271 42l9-25 9 25"/><path d="M82 88V55Q82 20 155 12Q228 20 228 55V88Z"/><path d="M112 88V66Q112 38 155 35Q198 38 198 66V88Z" fill="#f4e5c5"/><path d="M146 12V2h18v10M155 2V0"/></g><g fill="#f4e5c5"><path d="M139 88V68a16 16 0 0 1 32 0v20"/><path d="M92 88V65a10 10 0 0 1 20 0v23M198 88V65a10 10 0 0 1 20 0v23"/></g></svg>
+<div class="date-panel">
+  <span class="panel-eyebrow">PLEASE JOIN US</span>
+  <div class="date-day">Sunday</div>
+  <div class="date-main"><span>10</span><i>January</i><span>2027</span></div>
+  <div class="date-bottom"><span>✦</span> AFTER ASR PRAYER <span>✦</span></div>
 </div>
+<div class="venue-panel">
+  <div class="venue-icon">⌖</div>
+  <span class="person-label">THE CEREMONY</span>
+  <h2>Masjid al Mustafa</h2>
+  <p>Madani Avenue, Dhaka</p>
+</div>
+<div class="ornamental-rule lower"><span>❧</span><b>✧</b><span>❧</span></div>
+<div class="verse-block">
+  <div class="verse-arabic" lang="ar" dir="rtl">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+  <p>“And He placed between you affection and mercy.”</p>
+  <span>QUR’AN · SURAH AR-RUM 30:21</span>
+</div>
+<div class="closing">
+  <p>Your presence and duas will make our Nikkah<br>a truly cherished memory.</p>
+  <span class="closing-script">With love &amp; gratitude</span>
+  <div class="signature">Silvia <i>&amp;</i> Nabil</div>
+</div>
+<div class="card-bottomline"><span>✧</span> بِبَرَكَةِ اللَّهِ <span>✧</span></div>
 </section>
 
 </main>
